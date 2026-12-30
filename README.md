@@ -6,6 +6,7 @@ Python, curl and JavaScript examples for the [Vidu Spicy API](https://muapi.ai/v
 
 ## Related Projects
 
+- [Vidu Spicy API on Hugging Face](https://huggingface.co/Muapi/Vidu-Spicy-API)
 - [HappyWan-API](https://github.com/Anil-matcha/HappyWan-API): Python client for the HappyWan and HappyWan Spicy video endpoints
 - [AI-Video-API](https://github.com/Anil-matcha/AI-Video-API): video generation models compared through one API
 - [Image-to-Video-API](https://github.com/Anil-matcha/Image-to-Video-API): image-to-video capability guide and examples
